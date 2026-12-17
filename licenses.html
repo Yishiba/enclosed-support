@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Enclosed · Stroke data &amp; licenses · 笔画数据与许可</title>
+<style>
+:root { color-scheme:light; --ink:#133f35; --ruby:#92372d; --line:#d4cfbe }
+* { box-sizing:border-box }
+body { margin:0; background:#fbf8f0; color:#253f37; font:1.05rem/1.65 system-ui,sans-serif }
+main { max-width:43rem; margin:auto; padding:clamp(1.25rem,5vw,3rem); overflow-wrap:anywhere }
+#zh { display:none }
+#zh:target { display:block }
+#zh:target + #en { display:none }
+header, footer { display:flex; gap:1rem; flex-wrap:wrap; align-items:center; justify-content:space-between; padding:1rem 0; border-bottom:1px solid var(--line) }
+footer { border:0; border-top:1px solid var(--line); margin-top:2.5rem; font-size:.95rem }
+header a:first-child { font:italic 1.6rem Georgia,serif; text-decoration:none; color:var(--ink) }
+a { color:var(--ruby); text-underline-offset:.2em }
+a:focus-visible,summary:focus-visible { outline:2px solid var(--ink); outline-offset:4px }
+h1,h2 { font-family:Georgia,"Songti SC",serif; line-height:1.2; color:var(--ink); font-weight:400; text-wrap:balance }
+h1 { font-size:clamp(2.1rem,7vw,3.1rem); margin:2rem 0 1rem }
+h2 { font-size:1.55rem; margin:2.1rem 0 .65rem }
+p { margin:.5rem 0 1rem }
+aside { padding:1.2rem; background:#f1ecdd; border-left:3px solid var(--ruby); margin:1.5rem 0 }
+.download { display:inline-block; padding:.65rem 1.15rem; background:var(--ink); color:white; border-radius:.4rem; font-weight:600; text-decoration:none }
+small,details { font-size:.92rem }
+small { display:block; margin-top:.55rem }
+summary { cursor:pointer; color:var(--ruby); padding:.4rem 0 }
+code { font-size:.9em }
+li { margin:.5rem 0 }
+ul { padding-left:1.3rem }
+</style>
+</head>
+<body>
+<main>
+<section lang="zh-Hans" id="zh">
+<header><a href="./">Enclosed</a><a href="#en" lang="en">English</a></header>
+<h1>笔画数据与许可</h1>
+<p>这里提供时光信箱内置的 9,574 个汉字的通用笔画。任何人都可以免费下载，无需账号。</p>
+<aside>
+<a class="download" href="downloads/strokes-2026-11-23.zip" download>下载通用笔画数据</a>
+<small>ZIP · 1.36 MB · 2026 年 11 月 23 日版</small>
+<p>压缩包只有完整的 <code>strokes.dat</code> 和许可证 <code>ARPHICPL.TXT</code>，不含个人样字、信件或应用代码。</p>
+<details><summary>校验文件完整性</summary>
+<p>ZIP 文件的 SHA-256<br><code>1a0c7315c855b1489566f04e0ea9ba5fe5302afa56c8597a38e6ea32a37aa34f</code></p>
+<p>解压后 strokes.dat 的 SHA-256<br><code>4d3ebe6502c74ff7d1390441041bea329e36887795e70b8e0acb14620da70c90</code></p></details>
+</aside>
+<h2>汉字笔画来源</h2>
+<p>© 1999 Arphic Technology Co., Ltd. 字形资料来自 <a href="https://github.com/skishore/makemeahanzi/blob/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/COPYING">Make Me a Hanzi</a> 的 graphics.txt。时光信箱于 2026 年 11 月 23 日提取笔画中心线并量化坐标。</p>
+<p>修改后的完整数据按 <a href="licenses/ARPHICPL.TXT">Arphic 公共许可证</a> 提供。你可以按该许可复制、修改和再分发这份数据。数据按原样提供，不附带担保。</p>
+<h2>Material Icons 图标字体</h2>
+<p>© 2019 Google LLC。时光信箱使用 Flutter 附带的图标字体。构建优化时，Flutter 只保留应用使用的图标。</p>
+<ul>
+<li><a href="https://storage.googleapis.com/flutter_infra_release/flutter/fonts/3012db47f3130e62f7cc0beabff968a33cbec8d8/fonts.zip">Flutter 字体包</a>随附的<a href="licenses/MaterialIcons_LICENSE.txt">许可原文</a>为 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</li>
+<li><a href="https://github.com/google/material-design-icons#license">Google 上游项目</a>列出的许可为 <a href="licenses/Apache-2.0.txt">Apache License 2.0</a>。</li>
+</ul>
+<footer><a href="./">返回支持页</a><a href="privacy.html">隐私政策（英文）</a></footer>
+</section>
+<section id="en" lang="en">
+<header><a href="./">Enclosed</a><a href="#zh" lang="zh-Hans">简体中文</a></header>
+<h1>Stroke data &amp; licenses</h1>
+<p>Download the generic strokes for all 9,574 Chinese characters included in Enclosed. The files are free for everyone. No account is needed.</p>
+<aside>
+<a class="download" href="downloads/strokes-2026-11-23.zip" download>Download stroke data</a>
+<small>ZIP · 1.36 MB · November 23, 2026</small>
+<p>The archive contains only the complete <code>strokes.dat</code> file and its license, <code>ARPHICPL.TXT</code>. It contains no personal handwriting samples, letters or app code.</p>
+<details><summary>Verify file integrity</summary>
+<p>SHA-256 of the ZIP file<br><code>1a0c7315c855b1489566f04e0ea9ba5fe5302afa56c8597a38e6ea32a37aa34f</code></p>
+<p>SHA-256 of strokes.dat<br><code>4d3ebe6502c74ff7d1390441041bea329e36887795e70b8e0acb14620da70c90</code></p></details>
+</aside>
+<h2>Chinese character strokes</h2>
+<p>© 1999 Arphic Technology Co., Ltd. The glyph data comes from graphics.txt in <a href="https://github.com/skishore/makemeahanzi/blob/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/COPYING">Make Me a Hanzi</a>. On November 23, 2026, Enclosed extracted the stroke centerlines and quantized their coordinates.</p>
+<p>You may copy, modify and redistribute the complete modified data under the <a href="licenses/ARPHICPL.TXT">Arphic Public License</a>. The data is provided without warranty.</p>
+<h2>Material Icons</h2>
+<p>© 2019 Google LLC. Enclosed uses the Material Icons font supplied with Flutter. For optimized builds, Flutter creates a subset containing only the icons the app uses.</p>
+<ul>
+<li>The <a href="https://storage.googleapis.com/flutter_infra_release/flutter/fonts/3012db47f3130e62f7cc0beabff968a33cbec8d8/fonts.zip">Flutter font bundle</a> includes this <a href="licenses/MaterialIcons_LICENSE.txt">license file</a> for <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+<li><a href="https://github.com/google/material-design-icons#license">Google’s upstream project</a> lists the <a href="licenses/Apache-2.0.txt">Apache License 2.0</a>.</li>
+</ul>
+<footer><a href="./">Back to support</a><a href="privacy.html">Privacy policy</a></footer>
+</section>
+</main>
+</body>
+</html>
